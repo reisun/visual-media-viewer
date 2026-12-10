@@ -14,7 +14,11 @@
   in `docs/release-notes-vVERSION.md` so they are tracked and reviewed.
 
 All `dist` contents are ignored by Git. Source diagnostic tools remain tracked.
-Old previews and backups are kept outside the release inputs, not deleted.
+Keep local previews and backup executables outside the release inputs while
+they are needed for active verification or rollback. After the work is complete,
+remove obsolete local copies once the published archive is available or the
+artifact can be rebuilt from a recorded commit or tag. See the
+[build artifact retention rules](../AGENTS.md).
 
 ## Build And Package
 
