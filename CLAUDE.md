@@ -23,7 +23,7 @@ Docker-based cross-compilation (Linux -> Windows .exe):
 docker compose run --rm build
 ```
 
-Output: `target-docker/x86_64-pc-windows-gnu/release/visual-media-viewer.exe`
+With `./scripts/build.sh release`, the packaged inputs are copied to `dist/release/`.
 
 ## Directory Structure
 ```
@@ -73,4 +73,4 @@ visual-media-viewer/
 ## Development
 - All builds run inside Docker (do not install Rust in WSL2)
 - Target: x86_64-pc-windows-gnu (Windows .exe)
-- Build cache persists in ./target-docker/
+- Keep only build artifacts needed for active work. At the end of development, follow the [build artifact retention rules](AGENTS.md).
